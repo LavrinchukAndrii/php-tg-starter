@@ -1,0 +1,11 @@
+{
+    "update_id": 900000002,
+    "message": {
+        "message_id": 230,
+        "from": {"id": 444555666, "is_bot": false, "first_name": "Max", "language_code": "en"},
+        "chat": {"id": -1001234567890, "title": "Test group", "type": "supergroup"},
+        "date": 1765900100,
+        "text": "/echo@starter_test_bot Hello <b>world</b>",
+        "entities": [{"offset": 0, "length": 22, "type": "bot_command"}]
+    }
+}

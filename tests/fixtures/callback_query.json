@@ -1,0 +1,8 @@
+{
+    "update_id": 900000004,
+    "callback_query": {
+        "id": "4382bfdwdsb323b2d9",
+        "from": {"id": 111222333, "is_bot": false, "first_name": "Олена"},
+        "data": "some-button"
+    }
+}

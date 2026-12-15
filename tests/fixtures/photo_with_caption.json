@@ -1,0 +1,11 @@
+{
+    "update_id": 900000003,
+    "message": {
+        "message_id": 16,
+        "from": {"id": 111222333, "is_bot": false, "first_name": "Олена", "language_code": "uk"},
+        "chat": {"id": 111222333, "type": "private"},
+        "date": 1765900200,
+        "photo": [{"file_id": "AgACAgIAAxkBAAIBXX", "file_unique_id": "AQADxx", "width": 90, "height": 90}],
+        "caption": "/echo caption works too"
+    }
+}

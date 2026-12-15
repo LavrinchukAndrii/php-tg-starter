@@ -1,0 +1,11 @@
+{
+    "update_id": 900000001,
+    "message": {
+        "message_id": 15,
+        "from": {"id": 111222333, "is_bot": false, "first_name": "Олена", "last_name": "Коваль", "language_code": "uk"},
+        "chat": {"id": 111222333, "first_name": "Олена", "last_name": "Коваль", "type": "private"},
+        "date": 1765900000,
+        "text": "/start",
+        "entities": [{"offset": 0, "length": 6, "type": "bot_command"}]
+    }
+}
