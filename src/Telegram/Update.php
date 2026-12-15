@@ -4,15 +4,15 @@ declare(strict_types=1);
 
 namespace App\Telegram;
 
-final readonly class Update
+final class Update
 {
     /**
      * @param array<string, mixed> $raw
      */
     public function __construct(
-        public int $id,
-        public ?Message $message,
-        public array $raw,
+        public readonly int $id,
+        public readonly ?Message $message,
+        public readonly array $raw,
     ) {
     }
 

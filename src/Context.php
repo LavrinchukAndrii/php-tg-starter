@@ -12,15 +12,15 @@ use Psr\Log\LoggerInterface;
 /**
  * Everything a command handler needs, so handlers don't depend on the Bot itself.
  */
-final readonly class Context
+final class Context
 {
     public function __construct(
-        public Update $update,
-        public Message $message,
+        public readonly Update $update,
+        public readonly Message $message,
         /** Text after the command, trimmed. "/echo  hi there" -> "hi there" */
-        public string $args,
-        public TelegramApi $api,
-        public LoggerInterface $logger,
+        public readonly string $args,
+        public readonly TelegramApi $api,
+        public readonly LoggerInterface $logger,
     ) {
     }
 

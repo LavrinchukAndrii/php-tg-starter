@@ -7,16 +7,16 @@ namespace App\Telegram;
 /**
  * Only the fields the bot uses. The full raw update stays available on Update.
  */
-final readonly class Message
+final class Message
 {
     public function __construct(
-        public int $id,
-        public int $chatId,
-        public string $chatType,
-        public ?int $fromId,
-        public string $fromName,
-        public ?string $languageCode,
-        public string $text,
+        public readonly int $id,
+        public readonly int $chatId,
+        public readonly string $chatType,
+        public readonly ?int $fromId,
+        public readonly string $fromName,
+        public readonly ?string $languageCode,
+        public readonly string $text,
     ) {
     }
 

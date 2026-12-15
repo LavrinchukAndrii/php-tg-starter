@@ -4,14 +4,14 @@ declare(strict_types=1);
 
 namespace App;
 
-final readonly class Config
+final class Config
 {
     public function __construct(
-        public string $botToken,
-        public ?string $webhookUrl,
-        public ?string $webhookSecret,
-        public string $logLevel,
-        public string $logPath,
+        public readonly string $botToken,
+        public readonly ?string $webhookUrl,
+        public readonly ?string $webhookSecret,
+        public readonly string $logLevel,
+        public readonly string $logPath,
     ) {
     }
 
