@@ -27,14 +27,15 @@ Every time I started a new bot I ended up writing the same things again: checkin
 ## Quick start (local, 2 minutes)
 
 1. Create a bot with [@BotFather](https://t.me/BotFather) and copy the token.
-2. Clone and configure:
+2. Create the project and configure it:
 
    ```bash
-   git clone https://github.com/LavrinchukAndrii/php-tg-starter.git my-bot
+   composer create-project lavrinchukandrii/php-tg-starter my-bot
    cd my-bot
-   composer install
    cp .env.example .env      # put BOT_TOKEN in .env
    ```
+
+   Or clone it with `git clone https://github.com/LavrinchukAndrii/php-tg-starter.git my-bot` and run `composer install`.
 
 3. Start polling:
 

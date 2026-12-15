@@ -27,14 +27,15 @@
 ## Швидкий старт (локально, 2 хвилини)
 
 1. Створіть бота в [@BotFather](https://t.me/BotFather) і скопіюйте токен.
-2. Клонуйте й налаштуйте:
+2. Створіть проєкт і налаштуйте:
 
    ```bash
-   git clone https://github.com/LavrinchukAndrii/php-tg-starter.git my-bot
+   composer create-project lavrinchukandrii/php-tg-starter my-bot
    cd my-bot
-   composer install
    cp .env.example .env      # впишіть BOT_TOKEN у .env
    ```
+
+   Або клонуйте через `git clone https://github.com/LavrinchukAndrii/php-tg-starter.git my-bot` і виконайте `composer install`.
 
 3. Запустіть polling:
 
