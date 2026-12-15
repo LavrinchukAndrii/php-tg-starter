@@ -1,6 +1,8 @@
 # php-tg-starter
 
 [![CI](https://github.com/LavrinchukAndrii/php-tg-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/LavrinchukAndrii/php-tg-starter/actions/workflows/ci.yml)
+[![Packagist Version](https://img.shields.io/packagist/v/lavrinchukandrii/php-tg-starter)](https://packagist.org/packages/lavrinchukandrii/php-tg-starter)
+[![Downloads](https://img.shields.io/packagist/dt/lavrinchukandrii/php-tg-starter)](https://packagist.org/packages/lavrinchukandrii/php-tg-starter)
 ![PHP](https://img.shields.io/badge/php-8.2%20%7C%208.3%20%7C%208.4-777bb4)
 ![PHPStan](https://img.shields.io/badge/phpstan-level%208-brightgreen)
 ![Docker](https://img.shields.io/badge/docker-ready-2496ed)
