@@ -1,0 +1,20 @@
+services:
+  bot:
+    build: .
+    env_file: .env
+    ports:
+      - "8080:80"
+    volumes:
+      - ./logs:/var/www/html/logs
+    restart: unless-stopped
+
+  # Local development without a public URL:
+  #   docker compose --profile dev up polling
+  polling:
+    build: .
+    env_file: .env
+    command: php bin/polling.php
+    volumes:
+      - ./logs:/var/www/html/logs
+    profiles: [dev]
+    restart: unless-stopped
